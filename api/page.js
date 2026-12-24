@@ -1,4 +1,4 @@
-const S=require('./_site2.js'),{E,NAME,PAGES,CATS}=S,GUIDANCE=require('./tool-guidance.js');
+const S=require('./_site2.js'),{E,NAME,PAGES,CATS}=S,GUIDANCE=require('./_tool-guidance.js');
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const LOGO=`<svg width='26' height='26' viewBox='0 0 32 32' aria-hidden='true'><rect width='32' height='32' rx='8' fill='#4f46e5'/><path d='M9 16h10m-4-5l5 5-5 5' stroke='#fff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>`;
 const FAV=`data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%234f46e5%22/><path d=%22M9 16h10m-4-5l5 5-5 5%22 stroke=%22white%22 stroke-width=%222.5%22 fill=%22none%22 stroke-linecap=%22round%22/></svg>`;
