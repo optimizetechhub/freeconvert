@@ -1,0 +1,41 @@
+FreeConvertSEO source review and improvement report
+Prepared: 24 December 2026
+Status: Prepared source revision; NOT deployed to production.
+
+Scope reviewed
+- 67 page records in the supplied source registry.
+- 32 tool definitions in the source registry (the DA/PA tool is hidden unless a Moz or Open PageRank API key is configured).
+- 11 blog articles.
+- Shared page template, metadata layer, robots/sitemap/ads.txt generator, consent/analytics script, tool browser scripts and Vercel route configuration.
+
+Changes prepared
+1. Rewrote all 11 blog articles with practical steps, examples, limitations, FAQs and relevant source links. Original publication dates were retained; modified dates were set to 24 December 2026.
+2. Added Ananta Pradhan's supplied professional profile to the About page and added author bylines plus Person/Article structured data to blog articles.
+3. Added tool-specific explanations, examples and limitations to all 32 tool pages.
+4. Improved the SEO audit wording so its SEO/AEO/GEO scores are clearly described as site-specific checklist estimates, not Google scores or ranking predictions. Removed misleading fixed word-count and direct-answer length claims.
+5. Updated the technical checklist and content brief generator to avoid presenting arbitrary word counts, title lengths or answer lengths as Google requirements.
+6. Removed the obsolete meta-keywords tag output.
+7. Added a useful no-JavaScript explanation to tool pages; the instructions and supporting text remain in the HTML.
+8. Limited AdSense script insertion to content pages (home, tools, tool categories, blog index and articles), rather than contact, legal, support, About or service pages.
+9. Updated sitemap last-modified handling and included the new editorial/tool guidance modules in the source archive builder.
+10. Preserved existing Vercel routes, redirects, APIs and browser tool scripts apart from the documented content and audit changes.
+
+Validation performed
+- All JavaScript files pass Node.js syntax checks.
+- All 67 registered page records were rendered through the local page handler. The DA/PA page returned 404 in this local test because no Moz/Open PageRank credentials were configured; this is the existing intended gate.
+- Internal links in the rendered pages were checked against the page registry and route aliases; no broken internal page links were found.
+- All 32 tool IDs were checked against their browser-script handlers.
+- Blog author bylines, publication dates, modified dates and structured data were checked in rendered output.
+- Sitemap, robots.txt and llms.txt generators were checked locally.
+- AdSense script insertion was checked with a sample publisher ID: one script on content pages and none on contact/legal/support/About/service pages.
+- This is a source-level and local-render validation. Full interactive testing on real desktop/mobile devices and a production staging deployment are still required.
+
+Before production deployment
+- In Vercel, set SITE_NAME=FreeConvertSEO.
+- Set ADSENSE_CLIENT=ca-pub-8579722999632863 when connecting the site in AdSense. Verify /ads.txt after setting it.
+- Keep existing GA_MEASUREMENT_ID, GSC_VERIFICATION, WEB3FORMS_KEY and other required environment variables intact.
+- The current consent banner uses Google Consent Mode defaults but is not a Google-certified IAB TCF CMP. Before serving personalized ads to users in the EEA, UK or Switzerland, configure a Google-certified CMP integrated with IAB TCF or Google's certified Privacy & messaging option.
+- Verify that the Privacy Policy accurately describes the actual hosting, analytics, advertising and contact-form providers and data handling.
+- Run a staging deployment and test every interactive tool on current desktop and mobile browsers before promoting to production.
+- Submit the sitemap in Google Search Console after deployment and monitor indexing and performance.
+- AdSense approval and search rankings cannot be guaranteed.
